@@ -15,9 +15,14 @@
 
 - sol architecture must be aware of different heads, some things might break if we expect only 1 head or use the wrong head, should be speced
 
+- can we learn preference weights? instead of having a 1 value that is always computed. but then it gets weird because we need to do EV for preference...
+
 we need to store the embedding "version" for each checkpoint.. aswell as some other data like the version of the oracle data it should probably be documented somewhere
+    - yes, same for champion_identity, these stuff needs to be encoded, wait, or even stored in checkpoint
 
 - benchmarks! should be able to benchmark multiple heads
+
+- we should be thinking about tests? probably not because of the nature of the project
 
 # math & drafting
 - encode relationships i think are mathematically true about drafting and encode them into model (e.g synergy)
