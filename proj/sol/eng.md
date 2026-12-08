@@ -24,6 +24,9 @@ we need to store the embedding "version" for each checkpoint.. aswell as some ot
 
 - we should be thinking about tests? probably not because of the nature of the project
 
+- self-play reinforcement learning with preference as "absolute" value? idk i think it will just optimize to match preference picks
+    - this is a good idea but we need to test it if it actually correlates to wins in oracle and check some drafts by hand
+
 # math & drafting
 - encode relationships i think are mathematically true about drafting and encode them into model (e.g synergy)
     - "strong inductive bias can actually hurt performance if your assumptions are wrong. That's why the goal isn't to add as much structure as possible, but to add useful structure."
