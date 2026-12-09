@@ -7,6 +7,8 @@
 - we should do 5050 split on blue/red wins
     - we should also check that the same draft on different sides evaluates into somewhat equal position
 
+- some preferences should be added direcctly to the model (such as color consistency) along with the computed preference value of it
+
 - i might be able to hard-encode synergy pairings, this can also help in sol's personality
 
 - CUDA=1 flag override and ideal_checkpoint storage in sol_i.py
